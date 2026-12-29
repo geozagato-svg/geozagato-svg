@@ -1,5 +1,7 @@
 
-<h1 align="center">Hey, I'm Geo! ♡</h1>
+<p align="center">
+  <img src="./banner.png" width="100%" alt="Hey, I'm Geo!"/>
+</p>
 
 <p align="center">
   Software Engineering Student · Front-end Enthusiast
